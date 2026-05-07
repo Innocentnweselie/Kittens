@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whisker Haven | Adopt</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="../Index.html"><span class="brand-mark">WH</span><span><strong>Whisker Haven</strong><small>Kitten adoption studio</small></span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="../Index.html">Home</a><a href="kittens.html">Kittens</a><a class="active" href="adopt.html">Adopt</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
+      </nav>
+      <div class="header-actions"><a class="button ghost" href="login.html">Login</a><a class="button" href="signup.html">Sign Up</a></div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div>
+          <p class="eyebrow">Adoption application</p>
+          <h1>Start the process with the details that actually matter.</h1>
+          <p class="lead">We use your application to match you responsibly, not to bury you in unnecessary steps or unclear paperwork.</p>
+        </div>
+        <aside class="panel">
+          <h2>Before you apply</h2>
+          <ul class="check-list"><li>Review temperament and routine notes</li><li>Confirm your home allows pets</li><li>Plan transport and first-night setup</li><li>Be ready for a short follow-up call</li></ul>
+        </aside>
+      </section>
+
+      <section class="section split-layout">
+        <article class="panel">
+          <h2>Adoption form</h2>
+          <form class="form-grid" data-adoption-form>
+            <div class="field-group two">
+              <label class="field"><span>First name</span><input type="text" name="firstName" placeholder="Ariana" required></label>
+              <label class="field"><span>Last name</span><input type="text" name="lastName" placeholder="Coleman" required></label>
+            </div>
+            <div class="field-group two">
+              <label class="field"><span>Email address</span><input type="email" name="email" placeholder="ariana@example.com" required></label>
+              <label class="field"><span>Phone number</span><input type="tel" name="phone" placeholder="(614) 555-2081"></label>
+            </div>
+            <div class="field-group two">
+              <label class="field"><span>Preferred kitten</span><select name="preferredKitten" required><option>Juniper</option><option>Nori</option><option>Basil</option><option>Poppy</option><option>Fig</option><option>Marigold</option></select></label>
+              <label class="field"><span>Housing type</span><select name="housingType" required><option>Apartment</option><option>House</option><option>Shared accommodation</option></select></label>
+            </div>
+            <label class="field"><span>Tell us about your home and daily routine</span><textarea name="homeRoutine" placeholder="Include who lives with you, your schedule, and any existing pets." required></textarea></label>
+            <label class="field"><span>Previous pet experience</span><textarea name="petExperience" placeholder="What kind of pets have you cared for before?" required></textarea></label>
+            <div class="button-row"><button class="button" type="submit">Submit Application</button><a class="button ghost" href="kittens.html">Back to kittens</a></div>
+            <p class="helper form-feedback" data-form-feedback hidden></p>
+          </form>
+        </article>
+        <aside class="panel">
+          <h2>What happens next</h2>
+          <ul class="timeline-list"><li><strong>Step 1:</strong> We review your application within one business day.</li><li><strong>Step 2:</strong> Qualified adopters receive a meetup booking link.</li><li><strong>Step 3:</strong> We confirm fit, finalize care notes, and prepare pickup.</li></ul>
+          <div class="info-stack">
+            <article class="panel info-card"><h3>Included support</h3><p class="muted">Transition guide, feeding notes, litter setup suggestions, and first-week reminders.</p></article>
+            <article class="panel info-card"><h3>Best practice</h3><p class="muted">Use one quiet room for the first few days so your kitten can settle without overload.</p></article>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div><strong>Whisker Haven</strong><p>Adoption that balances warmth with preparation.</p></div>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="signup.html">Create Account</a></nav>
+    </footer>
+  </div>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

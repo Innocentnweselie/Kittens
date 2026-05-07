@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whisker Haven | Sign Up</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page">
+  <div class="page-shell auth-section">
+    <section class="auth-layout">
+      <article class="auth-card auth-panel">
+        <p class="eyebrow">Create account</p>
+        <h1>Open your Whisker Haven account and start building your shortlist.</h1>
+        <p class="lead">This gives adopters a place to manage applications, meetups, and kitten favorites.</p>
+        <p class="helper form-feedback" data-auth-gate-message hidden></p>
+        <form class="form-grid" data-signup-form>
+          <div class="field-group two">
+            <label class="field"><span>First name</span><input type="text" name="firstName" placeholder="First name" required></label>
+            <label class="field"><span>Last name</span><input type="text" name="lastName" placeholder="Last name" required></label>
+          </div>
+          <label class="field"><span>Email address</span><input type="email" name="email" placeholder="you@example.com" required></label>
+          <div class="field-group two">
+            <label class="field"><span>Password</span><input type="password" name="password" placeholder="Create password" required></label>
+            <label class="field"><span>Confirm password</span><input type="password" name="confirmPassword" placeholder="Repeat password" required></label>
+          </div>
+          <p class="helper">Use at least 8 characters with both a letter and a number.</p>
+          <p class="helper">On a new installation, the first signup becomes the super admin. After setup, this form creates adopter accounts only.</p>
+          <div class="button-row"><button class="button" type="submit">Create Account</button><a class="button ghost" data-auth-switch href="login.html">Already have an account?</a></div>
+          <p class="helper form-feedback" data-form-feedback hidden></p>
+        </form>
+      </article>
+
+      <aside class="auth-aside">
+        <div>
+          <p class="card-label">Inside your account</p>
+          <h2>Shortlists, status updates, and support notes.</h2>
+          <p class="lead">The account area helps adopters move from browsing to pickup without losing context.</p>
+        </div>
+        <div class="stack-list">
+          <article class="mini-card"><strong>Favorite kittens</strong><span class="muted">:Save profiles and revisit temperament notes later.</span></article>
+          <article class="mini-card"><strong>Application tracker</strong><span class="muted">:See review progress and next required step.</span></article>
+          <article class="mini-card"><strong>Visit plans</strong><span class="muted">Keep meetup times and reminders in one place.</span></article>
+        </div>
+      </aside>
+    </section>
+  </div>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whisker Haven | Login</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="auth-page">
+  <div class="page-shell auth-section">
+    <section class="auth-layout">
+      <article class="auth-card auth-panel">
+        <p class="eyebrow">Member login</p>
+        <h1>Sign in to track applications, visits, and favorite kittens.</h1>
+        <p class="lead">Use your account to continue the adoption process from where you left off.</p>
+        <p class="helper form-feedback" data-auth-gate-message hidden></p>
+        <form class="form-grid" data-login-form>
+          <label class="field"><span>Email address</span><input type="email" name="email" placeholder="you@example.com" required></label>
+          <label class="field"><span>Password</span><input type="password" name="password" placeholder="Enter your password" required></label>
+          <div class="button-row"><button class="button" type="submit">Login</button><a class="button ghost" href="../Index.html">Back home</a></div>
+          <p class="helper form-feedback" data-form-feedback hidden></p>
+        </form>
+        <p class="helper">No account yet? <a class="text-link" data-auth-switch href="signup.html">Create one here</a>.</p>
+        <p class="helper">Use this same sign-in form for adopter, admin, and super admin accounts.</p>
+        <p class="helper">Admin accounts are created by the super admin and then used here for sign-in.</p>
+      </article>
+
+      <aside class="auth-aside">
+        <div>
+          <p class="card-label">Why sign in</p>
+          <h2>One account for the full kitten journey.</h2>
+          <p class="lead">Save favorite profiles, review messages, and keep your adoption paperwork organized.</p>
+        </div>
+        <div class="auth-metrics">
+          <article class="mini-card"><strong>Saved lists</strong><span class="muted">Keep kitten profiles in one place</span></article>
+          <article class="mini-card"><strong>Visit tracking</strong><span class="muted">See confirmed meetups and notes</span></article>
+          <article class="mini-card"><strong>Status updates</strong><span class="muted">Monitor application progress</span></article>
+          <article class="mini-card"><strong>Care history</strong><span class="muted">Access approved kitten records</span></article>
+        </div>
+      </aside>
+    </section>
+  </div>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

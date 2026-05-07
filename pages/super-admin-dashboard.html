@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whisker Haven | Super Admin Dashboard</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="dashboard-page">
+  <div class="page-shell dash-section">
+    <section class="dashboard-shell">
+      <aside class="dashboard-sidebar super-admin-sidebar">
+        <div class="dashboard-brand"><span class="brand-mark">WH</span><div><strong>Whisker Haven</strong><small>Super admin console</small></div></div>
+        <span class="sidebar-tag">Platform oversight active</span>
+        <nav class="sidebar-nav" aria-label="Super admin navigation">
+          <a class="active" href="super-admin-dashboard.html">Platform overview</a>
+          <a href="#approval-queue">Approval queue</a>
+          <a href="#team-access">Team access</a>
+          <a href="admin-dashboard.html">Admin operations</a>
+          <a href="contact.html">Escalated messages</a>
+          <a href="../Index.html">Return to site</a>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <div class="dashboard-topbar">
+          <div><p class="eyebrow">Super admin console</p><h1>Govern the full adoption platform.</h1></div>
+          <div class="button-row"><a class="button" href="#team-access">Manage access</a><a class="button secondary" href="admin-dashboard.html">Open admin ops</a><a class="button ghost" href="/api/auth/logout?redirect=/pages/login.html">Log out</a></div>
+        </div>
+
+        <section class="super-banner">
+          <p class="card-label">Full authority</p>
+          <h2>Publishing rights, admin roles, compliance checks, and cross-team exceptions are managed here.</h2>
+          <p class="muted">This layer sits above the admin dashboard and is responsible for approving staff permissions, resolving escalations, and maintaining catalog-wide quality rules.</p>
+        </section>
+
+        <section class="metric-grid">
+          <article class="panel metric-card"><small>Total applications</small><strong>42</strong><span class="muted">Across all active kitten profiles</span></article>
+          <article class="panel metric-card"><small>Live staff accounts</small><strong>8</strong><span class="muted">3 with publishing rights</span></article>
+          <article class="panel metric-card"><small>Escalations waiting</small><strong>5</strong><span class="muted">2 need same-day review</span></article>
+          <article class="panel metric-card"><small>Platform health</small><strong>99.2%</strong><span class="muted">Catalog and dashboard services stable</span></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="dashboard-column">
+            <article class="panel dash-card" id="approval-queue">
+              <h3>Approval queue</h3>
+              <table class="data-table">
+                <thead><tr><th>Request</th><th>Owner</th><th>Status</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </article>
+
+            <article class="panel dash-card">
+              <h3>Audit log highlights</h3>
+              <ul class="timeline-list"></ul>
+            </article>
+          </div>
+
+          <div class="dashboard-column">
+            <article class="panel dash-card">
+              <h3>Team health and compliance</h3>
+              <p class="muted">Most staff workflows are within policy, but publishing approvals are clustering around the weekend schedule.</p>
+              <div class="progress"><span style="width:91%;"></span></div>
+              <ul class="check-list">
+                <li>Catalog review coverage confirmed through Sunday</li>
+                <li>All public kitten pages have visible care notes</li>
+                <li>Two staff accounts need scope confirmation before publish access</li>
+                <li>Escalation response target remains under four hours</li>
+              </ul>
+            </article>
+
+            <article class="panel dash-card">
+              <h3>Cross-team alerts</h3>
+              <table class="data-table">
+                <thead><tr><th>Area</th><th>Issue</th><th>Next step</th></tr></thead>
+                <tbody>
+                  <tr><td>Catalog</td><td>One profile awaiting final photo approval</td><td>Assign reviewer</td></tr>
+                  <tr><td>Operations</td><td>Weekend room capacity tightening</td><td>Shift intake review</td></tr>
+                  <tr><td>Support</td><td>Escalated adopter message unanswered</td><td>Route to lead</td></tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel dash-card" id="team-access">
+          <p class="eyebrow">Admin account management</p>
+          <h2>Create admin accounts and control staff permissions from one place.</h2>
+          <p class="muted">The first signup initializes the platform owner. After that, admin login credentials are created only from this console.</p>
+
+          <div class="dashboard-grid">
+            <div class="dashboard-column">
+              <article class="panel dash-card">
+                <h3>Current admin access</h3>
+                <table class="data-table">
+                  <thead><tr><th>Name</th><th>Role</th><th>Scope</th></tr></thead>
+                  <tbody></tbody>
+                </table>
+              </article>
+
+              <article class="admin-tip">
+                <p class="card-label">Governance notes</p>
+                <strong>What the super admin reviews</strong>
+                <ul class="check-list">
+                  <li>Who can publish directly to the public kitten catalog</li>
+                  <li>Who can approve adoption exceptions or reservations</li>
+                  <li>Which staff accounts can view sensitive application details</li>
+                  <li>Whether escalated messages are routed to the right lead</li>
+                </ul>
+              </article>
+            </div>
+
+            <article class="dashboard-column">
+              <form class="form-grid" data-super-admin-form>
+                <div class="field-group two">
+                  <label class="field">
+                    <span>First name</span>
+                    <input type="text" name="firstName" placeholder="Taylor" required>
+                  </label>
+                  <label class="field">
+                    <span>Last name</span>
+                    <input type="text" name="lastName" placeholder="Adams" required>
+                  </label>
+                </div>
+
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Admin email</span>
+                    <input type="email" name="email" placeholder="admin@whiskerhaven.org" required>
+                  </label>
+                  <label class="field">
+                    <span>Temporary password</span>
+                    <input type="password" name="password" placeholder="Create a secure password" required>
+                  </label>
+                </div>
+
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Account role</span>
+                    <input type="text" value="Admin" readonly>
+                  </label>
+                  <label class="field">
+                    <span>Primary scope</span>
+                    <select name="primaryScope">
+                      <option>Catalog and publishing</option>
+                      <option>Applications and visits</option>
+                      <option>Care and compliance</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Publishing rights</span>
+                    <select name="publishingRights">
+                      <option>Needs super admin approval</option>
+                      <option>Can publish directly</option>
+                      <option>No publish rights</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Application visibility</span>
+                    <select name="applicationVisibility">
+                      <option>Assigned cases only</option>
+                      <option>All shelter applications</option>
+                      <option>Restricted view</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <div class="button-row">
+                    <button class="button" type="submit">Create Admin Account</button>
+                    <a class="button secondary" href="admin-dashboard.html">Open Admin Dashboard</a>
+                  </div>
+                  <p class="admin-note">This form creates a real admin login account and adds that staff member to the platform records.</p>
+                </div>
+                <p class="helper form-feedback" data-form-feedback hidden></p>
+              </form>
+            </article>
+          </div>
+        </section>
+      </main>
+    </section>
+  </div>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

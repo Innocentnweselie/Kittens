@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whisker Haven | User Dashboard</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="dashboard-page">
+  <div class="page-shell dash-section">
+    <section class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="dashboard-brand"><span class="brand-mark">WH</span><div><strong>Whisker Haven</strong><small>Adopter dashboard</small></div></div>
+        <span class="sidebar-tag">Signed in account</span>
+        <nav class="sidebar-nav" aria-label="Dashboard navigation">
+          <a class="active" href="user-dashboard.html">Overview</a>
+          <a href="#saved-kittens-section">Saved Kittens</a>
+          <a href="adopt.html">Applications</a>
+          <a href="contact.html">Messages</a>
+          <a href="../Index.html">Return to site</a>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <div class="dashboard-topbar">
+          <div><p class="eyebrow">User dashboard</p><h1>Welcome back.</h1></div>
+          <div class="button-row"><a class="button secondary" href="kittens.html">Browse kittens</a><a class="button ghost" href="/api/auth/logout?redirect=/pages/login.html">Log out</a></div>
+        </div>
+
+        <section class="metric-grid">
+          <article class="panel metric-card"><small>Active application</small><strong>Juniper</strong><span class="muted">Home review in progress</span></article>
+          <article class="panel metric-card"><small>Meetup date</small><strong>May 8</strong><span class="muted">11:30 AM confirmed</span></article>
+          <article class="panel metric-card"><small>Saved kittens</small><strong>4</strong><span class="muted">Across 3 categories</span></article>
+          <article class="panel metric-card"><small>Profile completion</small><strong>88%</strong><span class="muted">One care-prep note left</span></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="dashboard-column">
+            <article class="panel dash-card">
+              <h3>Application progress</h3>
+              <p class="muted">Your adoption request for Juniper is moving through the final home-fit review.</p>
+              <div class="progress"><span style="width:76%;"></span></div>
+              <ul class="timeline-list"><li><strong>Submitted:</strong> May 1</li><li><strong>Reviewed:</strong> Personality match approved</li><li><strong>Next:</strong> Confirm first-night setup</li></ul>
+            </article>
+            <article class="panel dash-card" id="saved-kittens-section">
+              <h3>Saved kittens</h3>
+              <table class="data-table">
+                <thead><tr><th>Name</th><th>Status</th><th>Fit</th></tr></thead>
+                <tbody>
+                  <tr><td>Juniper</td><td>Application open</td><td>High match</td></tr>
+                  <tr><td>Nori</td><td>Meetup only</td><td>Quiet-home match</td></tr>
+                  <tr><td>Basil</td><td>Available</td><td>Active lifestyle</td></tr>
+                </tbody>
+              </table>
+            </article>
+          </div>
+
+          <div class="dashboard-column">
+            <article class="panel dash-card">
+              <h3>Upcoming visit</h3>
+              <ul class="schedule-list"><li><strong>Date:</strong> Thursday, May 8</li><li><strong>Time:</strong> 11:30 AM</li><li><strong>Advisor:</strong> Taylor, Adoption Team</li></ul>
+              <p class="helper">Bring a carrier if you plan to complete adoption the same day.</p>
+            </article>
+            <article class="panel dash-card">
+              <h3>Preparation checklist</h3>
+              <ul class="check-list"><li>Quiet room ready for first-night settling</li><li>Food and litter supplies selected</li><li>Transport carrier confirmed</li><li>Emergency vet contact saved</li></ul>
+            </article>
+          </div>
+        </section>
+      </main>
+    </section>
+  </div>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

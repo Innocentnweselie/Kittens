@@ -1,0 +1,2 @@
+◇ injected env (2) from .env // tip: ⌘ multiple files { path: ['.env.local', '.env'] }
+Whisker Haven backend running on http://localhost:3102

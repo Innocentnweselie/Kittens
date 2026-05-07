@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whisker Haven | Admin Dashboard</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="dashboard-page">
+  <div class="page-shell dash-section">
+    <section class="dashboard-shell">
+      <aside class="dashboard-sidebar">
+        <div class="dashboard-brand"><span class="brand-mark">WH</span><div><strong>Whisker Haven</strong><small>Admin dashboard</small></div></div>
+        <span class="sidebar-tag">Shelter operations active</span>
+        <nav class="sidebar-nav" aria-label="Admin navigation">
+          <a class="active" href="admin-dashboard.html">Overview</a>
+          <a href="#new-kitten">Add kitten</a>
+          <a href="kittens.html">Kitten inventory</a>
+          <a href="adopt.html">Applications</a>
+          <a href="contact.html">Messages</a>
+          <a href="../Index.html">Return to site</a>
+        </nav>
+      </aside>
+
+      <main class="dashboard-main">
+        <div class="dashboard-topbar">
+          <div><p class="eyebrow">Admin dashboard</p><h1>Operational snapshot</h1></div>
+          <div class="button-row"><a class="button" href="#new-kitten">Add New Kitten</a><a class="button secondary" href="kittens.html">Review listings</a><a class="button ghost" href="/api/auth/logout?redirect=/pages/login.html">Log out</a></div>
+        </div>
+
+        <section class="metric-grid">
+          <article class="panel metric-card"><small>Open applications</small><strong>14</strong><span class="muted">5 need follow-up today</span></article>
+          <article class="panel metric-card"><small>Available kittens</small><strong>6</strong><span class="muted">2 quiet-home profiles</span></article>
+          <article class="panel metric-card"><small>Visits booked</small><strong>9</strong><span class="muted">Through the weekend</span></article>
+          <article class="panel metric-card"><small>Capacity</small><strong>74%</strong><span class="muted">Within healthy range</span></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="dashboard-column">
+            <article class="panel dash-card">
+              <h3>Recent applications</h3>
+              <table class="data-table">
+                <thead><tr><th>Applicant</th><th>Kitten</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td>Ariana Coleman</td><td>Juniper</td><td>Home review pending</td></tr>
+                  <tr><td>David Kerr</td><td>Fig</td><td>Interview booked</td></tr>
+                  <tr><td>Natalie Hall</td><td>Marigold</td><td>Documents received</td></tr>
+                </tbody>
+              </table>
+            </article>
+            <article class="panel dash-card">
+              <h3>Listing health</h3>
+              <ul class="timeline-list"><li><strong>Juniper:</strong> profile complete, feature priority high</li><li><strong>Nori:</strong> temperament notes updated this morning</li><li><strong>Basil:</strong> care summary needs image crop refresh by 4:00 PM</li></ul>
+            </article>
+          </div>
+
+          <div class="dashboard-column">
+            <article class="panel dash-card">
+              <h3>Tasks for today</h3>
+              <ul class="check-list"><li>Approve two meetup requests</li><li>Upload Fig medical follow-up note</li><li>Confirm Saturday transport plan for Juniper pickup</li><li>Review three quiet-home applications</li></ul>
+            </article>
+            <article class="panel dash-card">
+              <h3>Capacity and care</h3>
+              <p class="muted">Current kitten room usage is stable, but the socialization schedule is close to capacity for the weekend.</p>
+              <div class="progress"><span style="width:74%;"></span></div>
+              <p class="helper">Recommendation: shift one intake review to Monday to avoid compressing observation windows.</p>
+            </article>
+            <article class="panel dash-card">
+              <h3>Escalation and governance</h3>
+              <p class="muted">Permission changes, platform publishing rules, and cross-team exceptions are managed centrally.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel dash-card" id="new-kitten">
+          <p class="eyebrow">New kitten entry</p>
+          <h2>Create a new listing with images, care notes, and adoption details.</h2>
+          <p class="muted">This content-entry area includes sample values again so the admin workflow reads like a real shelter tool.</p>
+
+          <div class="admin-editor-grid">
+            <div class="dashboard-column">
+              <article class="upload-drop">
+                <p class="card-label">Primary image</p>
+                <strong>Main profile photo</strong>
+                <p class="muted">Use the clearest front-facing image here. This image should lead the listing card and kitten profile.</p>
+                <label class="field">
+                  <span>Upload cover image</span>
+                  <input type="file" name="coverImage" accept="image/*">
+                </label>
+                <p class="admin-note">Suggested use: homepage feature, main catalog card, and profile header. Image uploads accept image files only and enforce a 5MB per-file limit.</p>
+              </article>
+
+              <div class="upload-gallery">
+                <article class="upload-slot">
+                  <strong>Gallery image 2</strong>
+                  <p class="muted">Playtime, climbing, or interaction shot.</p>
+                  <input type="file" name="galleryImages" accept="image/*">
+                </article>
+                <article class="upload-slot">
+                  <strong>Gallery image 3</strong>
+                  <p class="muted">Quiet resting photo for temperament context.</p>
+                  <input type="file" name="galleryImages" accept="image/*">
+                </article>
+                <article class="upload-slot">
+                  <strong>Gallery image 4</strong>
+                  <p class="muted">Close-up portrait or health-check image.</p>
+                  <input type="file" name="galleryImages" accept="image/*">
+                </article>
+              </div>
+
+              <article class="admin-tip">
+                <p class="card-label">Photo guidance</p>
+                <strong>What the listing should show</strong>
+                <ul class="check-list">
+                  <li>One clean portrait with visible eyes and face</li>
+                  <li>One activity image that shows play style</li>
+                  <li>One calm image that reflects rest behavior</li>
+                  <li>Consistent lighting so cards feel related</li>
+                </ul>
+              </article>
+            </div>
+
+            <article class="dashboard-column">
+              <form class="form-grid" data-admin-kitten-form enctype="multipart/form-data">
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Kitten name</span>
+                    <input type="text" name="name" placeholder="Maple" required>
+                  </label>
+                  <label class="field">
+                    <span>Status</span>
+                    <select name="status">
+                      <option>Available</option>
+                      <option>Meetup only</option>
+                      <option>Reviewing applications</option>
+                      <option>Reserved</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Age</span>
+                    <input type="text" name="age" placeholder="10 weeks old" required>
+                  </label>
+                  <label class="field">
+                    <span>Coat / breed notes</span>
+                    <input type="text" name="coat" placeholder="Blue-gray longhair mix" required>
+                  </label>
+                </div>
+
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Energy level</span>
+                    <select name="energyLevel">
+                      <option>Moderate</option>
+                      <option>Low</option>
+                      <option>High</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Best home fit</span>
+                    <input type="text" name="homeFit" placeholder="Quiet apartment, older kids, indoor-only" required>
+                  </label>
+                </div>
+
+                <label class="field">
+                  <span>Short card description</span>
+                  <textarea name="shortDescription" placeholder="Affectionate evening cuddle-bug with a calm settling routine." required></textarea>
+                </label>
+
+                <label class="field">
+                  <span>Full temperament notes</span>
+                  <textarea name="temperament" placeholder="Maple is playful in short bursts, seeks out people after toy sessions, and settles quickly once the room is quiet." required></textarea>
+                </label>
+
+                <div class="field-group two">
+                  <label class="field">
+                    <span>Feeding routine</span>
+                    <textarea name="feedingRoutine" placeholder="Wet food at 7:30 AM, dry support feed at 6:00 PM, treats only after litter use."></textarea>
+                  </label>
+                  <label class="field">
+                    <span>Health / care notes</span>
+                    <textarea name="healthNotes" placeholder="Starter vaccinations complete, dewormed, litter trained, follow-up weight check in two weeks."></textarea>
+                  </label>
+                </div>
+
+                <div class="publish-grid">
+                  <label class="field">
+                    <span>Homepage feature</span>
+                    <select name="homepageFeature">
+                      <option>Yes</option>
+                      <option>No</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Profile page ready</span>
+                    <select name="profileReady">
+                      <option>Ready</option>
+                      <option>Needs review</option>
+                    </select>
+                  </label>
+                  <label class="field">
+                    <span>Application priority</span>
+                    <select name="applicationPriority">
+                      <option>High</option>
+                      <option>Normal</option>
+                      <option>Low</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="form-actions">
+                  <div class="button-row">
+                    <button class="button" type="submit">Save Listing Draft</button>
+                    <a class="button secondary" href="kitten-profile.html">Open Public Profile</a>
+                  </div>
+                  <p class="admin-note">This form now stores kitten data in the backend. Public catalog rendering can be expanded from the same record set.</p>
+                </div>
+                <p class="helper form-feedback" data-form-feedback hidden></p>
+              </form>
+            </article>
+          </div>
+        </section>
+      </main>
+    </section>
+  </div>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>
